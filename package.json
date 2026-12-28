@@ -16,7 +16,7 @@
     "lint": "eslint --ext .js,.jsx ."
   },
   "dependencies": {
-    "@fontsource/archivo": "^5.1.1",
+    "@fontsource/archivo": "^5.2.5",
     "@fontsource/inter": "^5.1.1",
     "@fontsource/lora": "^5.1.1",
     "@headlessui/react": "^2.2.0",
@@ -36,22 +36,22 @@
     "gatsby-source-filesystem": "^5.14.0",
     "gatsby-source-flotiq": "^5.3.1",
     "gatsby-transformer-sharp": "^5.14.0",
-    "node": "^23.7.0",
+    "node": "^23.11.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-helmet": "^6.1.0",
     "react-multi-carousel": "^2.8.5",
     "typescript": "^5.7.3",
-    "webpack": "^5.97.1"
+    "webpack": "^5.99.7"
   },
   "devDependencies": {
-    "@babel/core": "^7.26.7",
+    "@babel/core": "^7.27.1",
     "@babel/eslint-parser": "^7.26.5",
     "@babel/plugin-syntax-flow": "^7.26.0",
     "@babel/plugin-transform-react-jsx": "^7.25.9",
     "@babel/preset-react": "^7.26.3",
     "@hot-loader/react-dom": "17.0.2",
-    "@typescript-eslint/parser": "^8.22.0",
+    "@typescript-eslint/parser": "^8.31.1",
     "autoprefixer": "^10.4.20",
     "babel-eslint": "^10.1.0",
     "cross-env": "^7.0.3",
