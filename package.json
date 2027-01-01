@@ -41,7 +41,7 @@
     "react-dom": "^18.3.1",
     "react-helmet": "^6.1.0",
     "react-multi-carousel": "^2.8.5",
-    "typescript": "^5.7.3",
+    "typescript": "^5.8.3",
     "webpack": "^5.99.7"
   },
   "devDependencies": {
